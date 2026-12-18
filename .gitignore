@@ -1,0 +1,10 @@
+python/venv/
+venv/
+.env
+python/.env
+__pycache__/
+*.pyc
+vector_db/
+python/vector_db/
+.DS_Store
+node_modules/
